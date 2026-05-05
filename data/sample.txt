@@ -1,0 +1,5 @@
+FastAPI is a modern Python web framework for building APIs quickly with clear type hints.
+FAISS is a fast vector similarity search library that can retrieve nearest embeddings at scale.
+Retrieval-Augmented Generation (RAG) combines search over trusted documents with generated answers.
+Embeddings are numerical vector representations of text that capture semantic meaning.
+In this project, uploaded text is chunked, embedded, indexed in FAISS, and queried for context.
